@@ -1,0 +1,252 @@
+{
+  "hero": {
+    "title": "Biznesingiz",
+    "title1": "o‘sishi uchun",
+    "title2": "innovatsion IT yechimlar",
+    "subtitle": "Nexara startaplar va korxonalarni masshtablanadigan, xavfsiz va chiroyli raqamli mahsulotlar bilan ta’minlaydi.",
+    "buttons": {
+      "consultation": "Bepul maslahat olish",
+      "viewWork": "Bizning ishlarimizni ko‘rish"
+    }
+  },
+  "navbar": {
+    "home": "Bosh sahifa",
+    "about": "Biz haqimizda",
+    "services": "Xizmatlar",
+    "portfolio": "Portfolio",
+    "team": "Jamoa",
+    "contact": "bog'lanish"
+  },
+  "aboutUs": {
+    "title": "Biz haqimizda",
+    "text": "Qanday qilib biz g‘oyalarni raqamli mahsulotlarga aylantirishimizni ko‘ring.",
+    "desc": "Nexarada biz texnologiyaning bizneslarni o‘zgartirish va insonlar hayotini yaxshilash kuchiga ishonamiz.Biz startaplar va korxonalar bilan hamkorlik qilib, masshtablanadigan dasturiy ta’minot, qulay mobil ilovalar va foydalanuvchiga qulay raqamli mahsulotlarni ishlab chiqamiz — ular real muammolarni hal qiladi va aniq natijalar beradi.\nTajribali dizaynerlar va dasturchilar jamoamiz ijodkorlik, strategiya va texnik tajribani uyg‘unlashtirib, sizning g‘oyalaringizni hayotga tatbiq etadi. Har bir loyihamiz biznes maqsadlaringizga mos kelishini ta’minlab, foydalanuvchilaringizga ishonch uyg‘otuvchi va o‘sishga turtki beruvchi qulay, qiziqarli tajribalarni taqdim etadi.",
+    "button": "Bizning ishlarimizni ko‘rish"
+  },
+  "eventSection": [
+    {
+      "title": "Jamoa a’zolari"
+    },
+    {
+      "title": "Mijozlar"
+    },
+    {
+      "title": "Loyiha raqami"
+    },
+    {
+      "title": "Tajriba"
+    }
+  ],
+  "serviceSection":
+    {
+      "title": "Xizmatlar",
+      "text": "Biz sizning biznes ehtiyojlaringizga mos, ishonchli va masshtablanuvchi IT yechimlar yaratamiz."
+    },
+  "serviceCard": {
+    "0": {
+      "title": "Veb-dizayn",
+      "description": "Biz zamonaviy va moslashuvchan veb-saytlar yaratamiz. Ular nafis dizayn va qulay foydalanuvchi tajribasini uyg‘unlashtiradi. Har bir sahifa brendingiz uslubini aks ettiradi va tashrif buyuruvchilarga intuitiv navigatsiya imkonini beradi."
+    },
+    "1": {
+      "title": "UI/UX dizayn",
+      "description": "Biz intuitiv, foydalanuvchiga qulay va vizual jozibali raqamli mahsulotlar ishlab chiqamiz. Bu foydalanuvchi tajribasini mukammallashtiradi va mijozlaringiz mahsulotdan mamnun bo‘lishini ta’minlaydi."
+    },
+    "2": {
+      "title": "Mobil ilovalar ishlab chiqish",
+      "description": "Biz kuchli iOS va Android ilovalarini yaratamiz. Ular yordamida auditoriyangizga samarali yetib borasiz va ularni jalb qilasiz. Ilovalar chiroyli interfeys va silliq ishlash orqali foydalanuvchilarni uzoq vaqt ushlab turadi."
+    },
+    "3": {
+      "title": "Maxsus dasturiy ta'minot",
+      "description": "Biz ishonchli, kengaytiriladigan va yuqori samarali dasturiy yechimlar ishlab chiqamiz. Ular biznesingiz jarayonlariga mos keladi, samaradorlikni oshiradi va xarajatlarni kamaytirishga yordam beradi."
+    },
+    "4": {
+      "title": "2D/3D animatsiya",
+      "description": "Biz g‘oyalaringizni hayotga tatbiq etadigan 2D va 3D animatsiyalar yaratamiz. Animatsiyalar auditoriyani o‘ziga tortadi, xabaringizni samarali yetkazadi va brendingizni yodda qolarli qiladi."
+    },
+    "5": {
+      "title": "Telegram bot",
+      "description": "Biz aqlli va funksional Telegram botlar ishlab chiqamiz. Ular jarayonlarni avtomatlashtiradi, mijozlar bilan muloqotni yaxshilaydi va xizmatlaringizni qulay qiladi. Botlar barcha qurilmalarda mukammal ishlaydi va tezkor javob beradi."
+    }
+  },
+
+  "softwareProcess": {
+    "title": "Dasturiy ta’minot ishlab chiqish jarayoni",
+    "text": "RealSoft mukammallik, ishonchlilik va o‘z vaqtida yetkazib berishni ta’minlaydigan kuchli va sinovdan o‘tgan dasturiy ta’minot ishlab chiqish jarayoniga amal qiladi."
+  },
+  "process": {
+    "1": {
+      "pi1": "Talablarni yig‘ish",
+      "pi2": "Biz mijozlarimizning biznes maqsadlarini chuqurroq tushunish uchun ular bilan yaqindan ishlaymiz"
+    },
+    "2": {
+      "pi1": "Dizayn",
+      "pi2": "Dizayner va dasturchilar jamoasi dastur funksionalligi, interfeysi haqida batafsil tavsif beradi"
+    },
+    "3": {
+      "pi1": "Dasturlash va test",
+      "pi2": "Biz ilg‘or texnologiyalar yordamida mahsulotni sinchkovlik bilan yaratamiz"
+    },
+    "4": {
+      "pi1": "Xizmat",
+      "pi2": "Tayyor loyiha joriy etiladi va doimiy qo‘llab-quvvatlash ta’minlanadi"
+    }
+  },
+  "portfolio": {
+    "title": "Portfolio",
+    "text": "Qanday qilib biz g‘oyalarni raqamli mahsulotlarga aylantirishimizni ko‘ring."
+  },
+  "team": {
+    "title": "Jamoa",
+    "text": "Bizning yagona va kuchli oilamiz.",
+    "button": "orqaga qaytish"
+  },
+  "teamMember": {
+    "1": {
+      "role": "Nexara kompaniyasining asoschisi va bosh direktori sifatida Abbas Usman kompaniyaning vizion va strategik yo‘nalishini boshqaradi. U kompaniyaning asosiy texnologik yo‘nalishini belgiladi va Vue.js bilan yaratilgan zamonaviy frontend yechimlarini ishlab chiqishni boshqardi, bu foydalanuvchiga qulay va innovatsion interfeyslarni taqdim etadi. Uning yetakchiligida Nexara katta va kichik jamoa loyihalarini muvaffaqiyatli amalga oshirdi va mijoz ehtiyojlariga mos samarali, intuitiv va vizual jihatdan jozibali raqamli mahsulotlarni yetkazdi. Dizayn va texnologiyani birlashtirib, u Nexarani raqamli transformatsiyada ishonchli hamkor sifatida pozitsiyaladi."
+    },
+    "2": {
+      "role": "Nexara kompaniyasida frontend dasturchisi sifatida Zahid Tajiyev javobgar bo‘lib, interaktiv va vizual jihatdan jozibali foydalanuvchi interfeyslarini yaratishda muhim rol o‘ynaydi. Vue.js kabi zamonaviy frameworklarda kuchli tajribaga ega bo‘lib, u murakkab g‘oyalarni silliq raqamli tajribalarga aylantiradi. Zohid kengaytiriladigan, saqlanadigan va interaktiv komponentlarni yaratishda chuqur jalb qilinadi, bu esa mijoz maqsadlari va oxirgi foydalanuvchi kutganlariga mos keladi. Toza kod, samaradorlik optimizatsiyasi va foydalanuvchi markazida dizayn yaratishga sodiqligi Nexaraga turli platformalarda innovatsion, yuqori sifatli mahsulotlarni yetkazishda yordam beradi."
+    },
+    "3": {
+      "role": "Nexara kompaniyasida Flutter dasturchisi sifatida Mavlonbek Ibragimov yuqori samarali, kross-platforma mobil ilovalarni yaratishga e’tibor qaratadi, ular chiroyli va barqaror UI bilan ta’minlangan. Dart va Flutter bo‘yicha chuqur tajribaga ega bo‘lib, u mahsulot g‘oyalarini tez, kengaytiriladigan va iOS hamda Androidda silliq ishlaydigan ilovalarga aylantiradi. Mavlonbek har bir ilovani zamonaviy foydalanish standartlariga mos va mijoz ehtiyojlariga javob beradigan qilib yaratish uchun texnik mahoratni ijodiy yechim bilan birlashtiradi. Toza arxitektura, moslashuvchan dizayn va samaradorlik optimizatsiyasiga bo‘lgan ishtiyoqi Nexara’da ishonchli va jozibali mobil yechimlarni taqdim etishda muhim rol o‘ynaydi."
+    },
+    "4": {
+      "role": "Nexara kompaniyasida Backend dasturchisi sifatida Boyqobilov Bexruz intuitiv va jozibali foydalanuvchi tajribalarini yaratishga bag‘ishlangan, ular biznes maqsadlar va foydalanuvchi ehtiyojlariga mos keladi. Dizayn prinsiplari va foydalanuvchi xatti-harakatlarini chuqur tushunishi bilan Bexruz murakkab g‘oyalarni toza, funksional va vizual jihatdan jozibali interfeyslarga aylantiradi. U dasturchilar va mahsulot jamoalari bilan yaqin hamkorlik qiladi va web hamda mobil platformalarda uzluksiz foydalanuvchi tajribasini ta’minlaydi. Uning dizayn falsafasi soddalik, kirish imkoniyati va barqarorlikka asoslangan bo‘lib, Nexara foydalanuvchilarga yoqadigan va ishonadigan raqamli mahsulotlarni yetkazib beradi."
+    },
+    "5": {
+      "role": "Nexara kompaniyasida Project Manager sifatida Zokirov Ibrokhimjon loyihalarni konseptdan yakunigacha boshqarishda, ularni vaqtida, reja doirasida va strategik maqsadlarga mos holda yetkazishda a’lo darajada ishlaydi. Kuchli tashkiliy mahorat va texnik hamda biznes jarayonlarni chuqur tushunishi bilan u cross-functional jamoalarni muvofiqlashtiradi, resurslarni samarali boshqaradi va loyihaga ta’sir qilishi mumkin bo‘lgan xavflarni kamaytiradi. Ibrokhimjon manfaatdor tomonlar va jamoa a’zolari o‘rtasida aniq muloqotni rivojlantiradi, bu esa hamkorlik muhitini yaratib, samaradorlik va innovatsiyani rag‘batlantiradi. Uning yondashuvi shaffoflik, moslashuvchanlik va natijaga yo‘naltirilgan rejalashtirishga asoslangan bo‘lib, Nexara har doim yuqori sifatli yechimlarni mijoz kutganlariga yetkazishini ta’minlaydi."
+    },
+    "6": {
+      "role": "Nexara kompaniyasida Flutter dasturchisi sifatida Sobirjon Pirmatov yuqori samarali, kross-platforma mobil ilovalarni yaratishga e’tibor qaratadi, ular chiroyli va barqaror UI bilan ta’minlangan. Dart va Flutter bo‘yicha chuqur tajribaga ega bo‘lib, u mahsulot g‘oyalarini tez, kengaytiriladigan va iOS hamda Androidda silliq ishlaydigan ilovalarga aylantiradi. Sobirjon har bir ilovani zamonaviy foydalanish standartlariga mos va mijoz ehtiyojlariga javob beradigan qilib yaratish uchun texnik mahoratni ijodiy yechim bilan birlashtiradi. Toza arxitektura, moslashuvchan dizayn va samaradorlik optimizatsiyasiga bo‘lgan ishtiyoqi Nexara’da ishonchli va jozibali mobil yechimlarni taqdim etishda muhim rol o‘ynaydi."
+    },
+    "7": {
+      "role": "Nexara kompaniyasida backend dasturchi sifatida Bekzod Bekaliyev kengaytiriladigan, xavfsiz va yuqori unumli server ilovalarini ishlab chiqishga ixtisoslashgan. U Node.js, Express va PostgreSQL texnologiyalarida katta tajribaga ega bo‘lib, zamonaviy veb va mobil ilovalar uchun samarali API va backend arxitekturalarini yaratishga e’tibor qaratadi. Bekzod shuningdek, bulutli yechimlarni integratsiya qilish va ma’lumotlar bazasi samaradorligini oshirishda tajribali bo‘lib, u ishlagan har bir mahsulotning barqaror va ishonchli ishlashini ta’minlaydi."
+    }
+
+  },
+  "events": {
+    "title": "Tadbirlar",
+    "text": "Dunyo bo‘ylab bizning do‘stlarimiz."
+  },
+  "company": {
+    "1": {
+      "desc": "Odoo kompaniyalarga ERP yechimlarini taklif qiladi."
+    },
+    "2": {
+      "desc": "Bilz biznesni avtomatlashtirish uchun ilg‘or texnologiyalarni taqdim etadi."
+    },
+    "3": {
+      "desc": "Amazon dunyodagi eng yirik e-commerce platformalaridan biridir."
+    },
+    "4": {
+      "desc": "FTP ma'lumotlarni uzatishda ishonchli hamkoringizdir."
+    }
+  },
+  "ourClients": {
+    "title": "Mijozlarimiz fikri",
+    "text": "Biz mijozlarimizning bizga bildirgan ishonchini qadrlaymiz va ularning kutganidan ham yuqori natijalar taqdim etishga intilamiz."
+  },
+  "contactForm": {
+    "title": "Bizga xabar qoldiring",
+    "text": "Quyidagi formani to‘ldiring, va jamoamiz tez orada siz bilan bog‘lanib loyihangizni muhokama qiladi.",
+    "name": "To‘liq ism",
+    "number": "Telefon raqam",
+    "email": "Elektron pochta",
+    "message": "Xabar",
+    "sendMessage": "Xabarni yuborish",
+    "ifMessage": "yuborilmoqda..."
+  },
+  "footer": {
+    "title": "Nexara kengaytiriladigan dasturlar, mobil ilovalar va foydalanuvchiga qulay dizaynlarni yaratadi, ular bizneslarning rivojlanishiga va real muammolarni hal qilishiga yordam beradi.",
+    "home": "Bosh sahifa",
+    "about": "Biz haqimizda",
+    "service": "Xizmatlar",
+    "portfolio": "Partfolio",
+    "team": "Jamoa",
+    "bottom": "© 2025 Nexara Global Software IT Company. Barcha huquqlar himoyalangan."
+  },
+  "services": [
+    {
+      "id": 1,
+      "title": "Kompaniya",
+      "description": "Nexara — 2024-yil 12-iyunda tashkil etilgan xalqaro dasturiy ta'minot ishlab chiqish IT-kompaniyasi. Kompaniya asoschisi Abbos Usmonning so‘zlariga ko‘ra, kompaniya falsafasi O‘zbekistondagi IT sohasida xalqaro standartlarga javob beradigan jamoani shakllantirish, yosh dasturchilarga rivojlanish va rasmiy ishga joylashish imkoniyatini yaratish hamda kompaniyani jahon IT-arenasida munosib o‘ringa olib chiqishga intilishdan iborat."
+    },
+    {
+      "id": 2,
+      "title": "Ko‘nikmalar",
+      "description": "Biz texnologiyalarning biznesni o‘zgartirish va hayotni yaxshilash kuchiga ishonamiz. Biz startaplar va yirik korxonalar bilan hamkorlik qilib, masshtablanuvchi dasturiy ta'minot, qulay mobil ilovalar va foydalanuvchilar uchun qulay bo‘lgan raqamli mahsulotlarni ishlab chiqamiz. Ular haqiqiy muammolarni hal qilib, o‘lchanadigan natijalarni beradi. Bizning tajribali dizayner va dasturchilar jamoamiz kreativlik, strategiya va texnik tajribani uyg‘unlashtirib, sizning g‘oyalaringizni hayotga tatbiq etadi. Biz har bir loyiha biznes maqsadlariga mos kelishini, foydalanuvchilarga qulay va qiziqarli tajriba berishini, shu orqali ishonchni mustahkamlash va o‘sishga hissa qo‘shishini kafolatlaymiz."
+    },
+    {
+      "id": 3,
+      "title": "Qadriyatlar",
+      "description": "Kompaniya jamoasi 5 kishidan iborat. Ular kompaniya falsafasiga ishongan va loyihaning rivojlanishiga o‘z hissasini qo‘shishni istagan. Bugungi kunga kelib ular kompaniyaga sodiq qolib, turli yo‘nalishlarda (mobil dasturlash, analitika, frontend, backend, marketing va hokazo) o‘z jamoalarini rivojlantirishmoqda."
+    }
+  ],
+  "teamPage": {
+    "title": "jamoa",
+    "text": "Biz birlikda va kuchli oilamiz."
+  },
+  "map": {
+    "title": "Nexara manzili"
+  },
+  "portfolioSingle": {
+    "button": "orqaga qaytish"
+  },
+  "portfolioPage": {
+    "0": {
+      "title": "Sonic",
+      "category": "Veb-sayt",
+      "description": "Sonic Collection — zamonaviy nafislik va jasorat uyg‘unligi. Har bir blazer o‘ziga xos uslub, sifatli material va qulaylikni mujassam etgan."
+    },
+    "1": {
+      "title": "Usman Fabric",
+      "category": "Veb ilova",
+      "description": "Usman Fabric — 1991 yildan buyon erkaklar uchun mato va blazer ishlab chiqaruvchi brend. Biz yaratgan yechim katalogni zamonaviy va qulay shaklda taqdim etadi."
+    },
+    "2": {
+      "title": "Suudland Travel",
+      "category": "Mobil ilova",
+      "description": "Sayohatingizni rejalashtiring: qulay bron qilish, mehmonxonalar va manzillarni tanlash hamda marshrutlarni boshqarish imkonini beradigan mobil ilova."
+    },
+    "3": {
+      "title": "Shop Analitic",
+      "category": "Mobil ilova",
+      "description": "Doimiy mijozlarni jalb qilish uchun samarali vosita. Kampaniyalarni tez ishga tushiring, xaridorlar bilan aloqa qiling va doimiy munosabatlar yarating."
+    },
+    "4": {
+      "title": "Avatran Soul",
+      "category": "Mobil ilova",
+      "description": "Yo‘qotishdan aziyat chekayotganlar uchun AI asosidagi yordamchi. Ya’qinlaringiz bilan suhbatlashish, xotiralarni baham ko‘rish va tasalli topish imkonini beradi."
+    },
+    "5": {
+      "title": "Invisio",
+      "category": "Veb-sayt",
+      "description": "Shovqinli va xavfli muhitlar uchun maxsus aloqa tizimi. Himoya qiluvchi garnituralar, portativ jihozlar va mobil ilovadan iborat integratsiyalashgan yechim."
+    },
+    "6": {
+      "title": "ihoreca",
+      "category": "Mobil ilova",
+      "description": "E-Procurement tizimi: oziq-ovqat, jihozlar va mehmonxona buyumlarini onlayn buyurtma qilish, narx so‘rash va tezkor xarid qilish imkonini beradi."
+    },
+    "7": {
+      "title": "reType",
+      "category": "Veb-sayt",
+      "description": "Markdown fayllaridan tezkor va sodda veb-saytlar yaratadigan static site generator. Kod yozmasdan hujjatlar va kontentni joylashtirish imkonini beradi."
+    },
+    "8": {
+      "title": "KOREAN FENCING FEDERATION",
+      "category": "Mobil ilova",
+      "description": "Janubiy Koreya qilichbozlik federatsiyasi uchun rasmiy ilova. Sportni targ‘ib qilish va musobaqalarni boshqarishda zamonaviy texnologiyalarni qo‘llaydi."
+    },
+    "9": {
+      "title": "JOBS Clinic",
+      "category": "Mobil ilova",
+      "description": "Sog‘liqni qo‘llab-quvvatlash uchun mo‘ljallangan mobil ilova. Turli qurilmalarda ishlaydi va foydalanuvchilarga qulay xizmat ko‘rsatadi."
+    }
+  }
+
+
+
+
+
+}

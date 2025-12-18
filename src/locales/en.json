@@ -1,0 +1,229 @@
+{
+  "hero": {
+    "title": "For your business",
+    "title1": "growth",
+    "title2": "innovative IT solutions",
+    "subtitle": "Nexara provides startups and companies with scalable, secure, and beautiful digital products.",
+    "buttons": {
+      "consultation": "Get a free consultation",
+      "viewWork": "View our work"
+    }
+  },
+  "navbar": {
+    "home": "Home",
+    "about": "About Us",
+    "services": "Services",
+    "portfolio": "Portfolio",
+    "team": "Team",
+    "contact": "contact"
+  },
+  "aboutUs": {
+    "title": "About Us",
+    "text": "Discover how we turn ideas into digital products.",
+    "desc": "At Nexara, we believe in the power of technology to transform businesses and improve people’s lives. We work with startups and companies to develop scalable software, user-friendly mobile apps, and digital products that solve real problems and deliver measurable results.\nOur team of experienced designers and developers combines creativity, strategy, and technical expertise to bring your ideas to life. Every project we deliver aligns with business goals and provides users with a convenient and engaging experience that builds trust and drives growth.",
+    "button": "View our work"
+  },
+  "eventSection": [
+    { "title": "Team Members" },
+    { "title": "Clients" },
+    { "title": "Projects Completed" },
+    { "title": "Experience" }
+  ],
+  "serviceSection": {
+    "title": "Services",
+    "text": "We create reliable and scalable IT solutions tailored to your business needs."
+  },
+  "serviceCard": {
+    "0": {
+      "title": "Web Design",
+      "description": "We create modern and responsive websites that combine elegant design and seamless user experience. Each page reflects your brand’s identity and provides intuitive navigation."
+    },
+    "1": {
+      "title": "UI/UX Design",
+      "description": "We design intuitive, user-friendly, and visually appealing digital products. This improves user experience and ensures customer satisfaction."
+    },
+    "2": {
+      "title": "Mobile App Development",
+      "description": "We build powerful iOS and Android apps that help you effectively reach your audience and retain users with beautiful interfaces and smooth functionality."
+    },
+    "3": {
+      "title": "Custom Software",
+      "description": "We develop reliable, scalable, and high-performance software solutions. They adapt to your business processes, increase efficiency, and reduce costs."
+    },
+    "4": {
+      "title": "2D/3D Animation",
+      "description": "We create stunning 2D and 3D animations that bring your ideas to life. They capture attention, deliver your message effectively, and make your brand memorable."
+    },
+    "5": {
+      "title": "Telegram Bot",
+      "description": "We build intelligent and functional Telegram bots. They automate processes, improve customer communication, and make your services more convenient. Bots work seamlessly across all devices and respond instantly."
+    }
+  },
+  "softwareProcess": {
+    "title": "Software Development Process",
+    "text": "RealSoft follows a reliable and proven software development process that ensures quality, reliability, and on-time delivery."
+  },
+  "process": {
+    "1": {
+      "pi1": "Requirements Gathering",
+      "pi2": "We work closely with clients to deeply understand their business goals"
+    },
+    "2": {
+      "pi1": "Design",
+      "pi2": "Our designers and developers detail the functionality and interface"
+    },
+    "3": {
+      "pi1": "Programming & Testing",
+      "pi2": "We carefully build the product using modern technologies"
+    },
+    "4": {
+      "pi1": "Support",
+      "pi2": "The finished project is deployed and continuously supported"
+    }
+  },
+  "portfolio": {
+    "title": "Portfolio",
+    "text": "Discover how we turn ideas into digital products."
+  },
+  "team": {
+    "title": "Team",
+    "text": "Our united and strong family.",
+    "button": "Go back"
+  },
+  "teamMember": {
+    "1": {
+      "role": "As the founder and CEO of Nexara, Abbas Usmon leads the vision and strategic direction of the company. He defined the key technology strategy and spearheaded the development of modern frontend solutions on Vue.js, delivering user-friendly and innovative interfaces. Under his leadership, Nexara has successfully delivered projects of various scales, providing effective, intuitive, and visually appealing digital products. By combining design and technology, he positioned Nexara as a trusted partner in digital transformation."
+    },
+    "2": {
+      "role": "As a frontend developer at Nexara, Zakhid Tadjiev plays a key role in building interactive and visually appealing user interfaces. With expertise in modern frameworks like Vue.js, he turns complex ideas into seamless digital experiences. Zakhid is deeply involved in creating scalable, maintainable, and interactive components that align with client goals and user expectations. His commitment to clean code, performance optimization, and user-focused design helps Nexara deliver innovative, high-quality products."
+    },
+    "3": {
+      "role": "As a Flutter developer at Nexara, Mavlonbek Ibragimov focuses on creating high-performance cross-platform mobile applications with beautiful and stable interfaces. With deep expertise in Dart and Flutter, he transforms ideas into fast, scalable, and smoothly functioning apps for iOS and Android. Mavlonbek combines technical excellence with creative solutions, building apps that meet modern standards and client needs."
+    },
+    "4": {
+      "role": "As a backend developer at Nexara, Boyqobilov Bexruz is dedicated to creating intuitive and attractive user solutions that align with business goals and client needs. His strong understanding of design principles and user behavior allows him to transform complex ideas into clean, functional, and visually appealing interfaces. He collaborates closely with development and product teams, ensuring a seamless experience across web and mobile platforms."
+    },
+    "5": {
+      "role": "As a Project Manager at Nexara, Zokirov Ibrokhimjon is responsible for managing projects from concept to completion, ensuring timely delivery and alignment with strategic objectives. With strong organizational skills and a deep understanding of technical and business processes, he coordinates cross-functional teams and effectively manages resources."
+    },
+    "6": {
+      "role": "As a Flutter developer at Nexara, Sobirjon Pirmatov focuses on building high-performance cross-platform mobile applications with beautiful and stable interfaces. With expertise in Dart and Flutter, he transforms ideas into fast and scalable apps for iOS and Android, combining technical skills with creative solutions."
+    },
+    "7": {
+      "role": "As a backend developer at Nexara, Bekzod Bekaliyev specializes in developing scalable, secure, and high-performance server-side applications. With strong expertise in Node.js, Express, and PostgreSQL, he focuses on building efficient APIs and backend architectures that power modern web and mobile apps. Bekzod is also experienced in integrating cloud solutions and optimizing database performance, ensuring reliability and smooth operation of every product he works on."
+    }
+  },
+
+  "events": {
+    "title": "Events",
+    "text": "Our friends all over the world."
+  },
+  "company": {
+    "1": { "desc": "Odoo provides ERP solutions for companies." },
+    "2": { "desc": "Bilz delivers advanced technologies for business automation." },
+    "3": { "desc": "Amazon is one of the largest e-commerce platforms in the world." },
+    "4": { "desc": "FTP is your trusted partner in data transfer." }
+  },
+  "ourClients": {
+    "title": "Client Reviews",
+    "text": "We value the trust of our clients and strive to exceed their expectations."
+  },
+  "contactForm": {
+    "title": "Leave us a message",
+    "text": "Fill out the form below and our team will contact you soon to discuss your project.",
+    "name": "Full Name",
+    "number": "Phone Number",
+    "email": "Email",
+    "message": "Message",
+    "sendMessage": "Send Message",
+    "ifMessage": "sending..."
+  },
+  "footer": {
+    "title": "Nexara develops scalable applications, mobile solutions, and user-friendly designs that help businesses grow and solve real challenges.",
+    "home": "Home",
+    "about": "About Us",
+    "service": "Services",
+    "portfolio": "Portfolio",
+    "team": "Team",
+    "bottom": "© 2025 Nexara Global Software IT Company. All rights reserved."
+  },
+  "services": [
+    {
+      "id": 1,
+      "title": "Company",
+      "description": "Nexara is an international software development company founded on June 12, 2024. According to founder Abbas Usmon, the company’s philosophy is to build a team that meets international IT standards in Uzbekistan, provide opportunities for young developers, and promote the company on the global IT arena."
+    },
+    {
+      "id": 2,
+      "title": "Skills",
+      "description": "We believe in the power of technology to change businesses and improve lives. We collaborate with startups and large companies, creating scalable software, user-friendly mobile apps, and digital products. They solve real problems and deliver measurable results."
+    },
+    {
+      "id": 3,
+      "title": "Values",
+      "description": "The company team consists of 5 people who believe in its philosophy and strive to contribute to project development. Today, they remain committed to the company and continue to grow their expertise in mobile development, analytics, frontend, backend, marketing, and more."
+    }
+  ],
+  "teamPage": {
+    "title": "Team",
+    "text": "We are a united and strong family."
+  },
+  "map": {
+    "title": "Nexara Address"
+  },
+  "portfolioSingle": {
+    "button": "Go back"
+  },
+  "portfolioPage": {
+    "0": {
+      "title": "Sonic",
+      "category": "Website",
+      "description": "Sonic Collection — a fusion of modern elegance and bold character. Each blazer reflects unique style, high-quality materials, and comfort."
+    },
+    "1": {
+      "title": "Usman Fabric",
+      "category": "Web App",
+      "description": "Usman Fabric — a menswear brand producing fabrics and blazers since 1991. Our solution presents the catalog in a modern and convenient format."
+    },
+    "2": {
+      "title": "Suudland Travel",
+      "category": "Mobile App",
+      "description": "Plan your trips with ease: convenient booking, hotel and destination selection, and itinerary management in one app."
+    },
+    "3": {
+      "title": "Shop Analitic",
+      "category": "Mobile App",
+      "description": "An efficient tool for attracting and retaining customers. Quick campaign launches, customer interaction, and building long-term relationships."
+    },
+    "4": {
+      "title": "Avatran Soul",
+      "category": "Mobile App",
+      "description": "An AI assistant for those coping with loss. Communicate with loved ones, share memories, and find comfort."
+    },
+    "5": {
+      "title": "Invisio",
+      "category": "Website",
+      "description": "An integrated communication system for noisy and high-risk environments. Protective headsets, portable devices, and a mobile app."
+    },
+    "6": {
+      "title": "ihoreca",
+      "category": "Mobile App",
+      "description": "An e-procurement system: online ordering of food, equipment, and hotel supplies, price requests, and fast purchasing."
+    },
+    "7": {
+      "title": "reType",
+      "category": "Website",
+      "description": "A static site generator that builds fast and simple websites from Markdown files. Publish documents and content with zero coding."
+    },
+    "8": {
+      "title": "KOREAN FENCING FEDERATION",
+      "category": "Mobile App",
+      "description": "The official app of the Korean Fencing Federation. Promoting the sport and managing competitions with technology."
+    },
+    "9": {
+      "title": "JOBS Clinic",
+      "category": "Mobile App",
+      "description": "A mobile app for health support. Available across devices and providing convenient services for users."
+    }
+  }
+}
